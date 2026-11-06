@@ -1,3 +1,7 @@
 <resources>
     <string name="app_name">AppDeportes</string>
+    <string name="titulo_inicio">GESTIÓN DEPORTIVA</string>
+    <string name="btn_participantes">Registrar participante</string>
+    <string name="btn_torneos">Registrar torneo</string>
+    <string name="btn_lista">Ver torneos</string>
 </resources>
