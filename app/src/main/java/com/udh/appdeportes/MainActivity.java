@@ -10,6 +10,7 @@ import androidx.core.view.WindowInsetsCompat;
 import android.content.Intent;
 import android.widget.Button;
 import com.udh.appdeportes.controller.ParticipanteActivity;
+import com.udh.appdeportes.controller.TorneoActivity;
 
 public class MainActivity extends AppCompatActivity {
 
@@ -20,9 +21,15 @@ public class MainActivity extends AppCompatActivity {
         setContentView(R.layout.activity_main);
 
         Button btnParticipantes = findViewById(R.id.btnParticipantes);
+        Button btnTorneos = findViewById(R.id.btnTorneos);
 
         btnParticipantes.setOnClickListener(v -> {
             Intent intent = new Intent(MainActivity.this, ParticipanteActivity.class);
+            startActivity(intent);
+        });
+
+        btnTorneos.setOnClickListener(v -> {
+            Intent intent = new Intent(MainActivity.this, TorneoActivity.class);
             startActivity(intent);
         });
 

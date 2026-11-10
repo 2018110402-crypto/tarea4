@@ -15,4 +15,10 @@
     <string name="btn_guardar">Guardar </string>
     <string name="error_campos">Complete los campos obligatorios</string>
     <string name="guardado_correcto">Participante registrado correctamente</string>
+    <string name="titulo_torneo">Registro de torneo</string>
+    <string name="hint_nombre_torneo">Ingrese el nombre del torneo</string>
+    <string name="hint_lugar">Ingrese el lugar del torneo</string>
+    <string name="hint_fecha">Ingrese la fecha del torneo</string>
+    <string name="lbl_categoria">Categoría</string>
+    <string name="btn_guardar_torneo">Guardar torneo</string>
 </resources>
