@@ -21,4 +21,5 @@
     <string name="hint_fecha">Ingrese la fecha del torneo</string>
     <string name="lbl_categoria">Categoría</string>
     <string name="btn_guardar_torneo">Guardar torneo</string>
+    <string name="titulo_lista_torneos">LISTA DE TORNEOS</string>
 </resources>
