@@ -1,22 +1,4 @@
+
 <resources>
     <string name="app_name">AppDeportes</string>
-    <string name="titulo_inicio">GESTIÓN DEPORTIVA</string>
-    <string name="btn_participantes">Registrar participante</string>
-    <string name="btn_torneos">Registrar torneo</string>
-    <string name="btn_lista">Ver torneos</string>
-    <string name="titulo_participante">Registro de participante</string>
-    <string name="hint_nombre">Ingrese el nombre completo</string>
-    <string name="hint_apellidos">Ingrese los apellidos</string>
-    <string name="hint_correo">Ingrese el correo electrónico</string>
-    <string name="hint_telefono">Ingrese el número de teléfono</string>
-    <string name="btn_guardar">Guardar </string>
-    <string name="error_campos">Complete los campos obligatorios</string>
-    <string name="guardado_correcto">Participante registrado correctamente</string>
-    <string name="titulo_torneo">Registro de torneo</string>
-    <string name="hint_nombre_torneo">Ingrese el nombre del torneo</string>
-    <string name="hint_lugar">Ingrese el lugar del torneo</string>
-    <string name="hint_fecha">Ingrese la fecha del torneo</string>
-    <string name="lbl_categoria">Categoría</string>
-    <string name="btn_guardar_torneo">Guardar torneo</string>
-    <string name="titulo_lista_torneos">LISTA DE TORNEOS</string>
 </resources>

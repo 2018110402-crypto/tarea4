@@ -14,7 +14,7 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginTop="28dp"
-        android:text="@string/titulo_torneo"
+        android:text="Registro Torneo"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintHorizontal_bias="0.498"
         app:layout_constraintStart_toStartOf="parent"
@@ -30,74 +30,68 @@
         android:layout_marginTop="40dp"
         android:layout_marginEnd="24dp"
         android:minHeight="48dp"
-        android:hint="@string/hint_nombre_torneo"
+        android:hint="ingresa el nombre del torneo"
         android:inputType="text"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@id/tvTituloTorneo" />
 
+
     <EditText
-        android:id="@+id/etLugar"
+        android:id="@+id/etFechaInicio"
         android:layout_width="0dp"
         android:layout_height="wrap_content"
         android:layout_marginStart="24dp"
         android:layout_marginTop="16dp"
         android:layout_marginEnd="24dp"
         android:minHeight="48dp"
-        android:hint="@string/hint_lugar"
-        android:inputType="text"
+        android:hint="Ingresa la fecha de inicio"
+        android:inputType="date"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@id/etNombreTorneo" />
 
     <EditText
-        android:id="@+id/etFecha"
+        android:id="@+id/etFechaFin"
         android:layout_width="0dp"
         android:layout_height="wrap_content"
         android:layout_marginStart="24dp"
         android:layout_marginTop="16dp"
         android:layout_marginEnd="24dp"
         android:minHeight="48dp"
-        android:hint="@string/hint_fecha"
+        android:hint="Ingresa la fecha de culminacion"
         android:inputType="date"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@id/etLugar" />
-
-    <TextView
-        android:id="@+id/tvCategoria"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_marginStart="24dp"
-        android:layout_marginTop="16dp"
-        android:text="@string/lbl_categoria"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@id/etFecha" />
+        app:layout_constraintTop_toBottomOf="@id/etFechaInicio" />
 
     <Spinner
-        android:id="@+id/spCategoria"
+        android:id="@+id/spEstado"
         android:layout_width="0dp"
         android:layout_height="wrap_content"
-        android:layout_marginStart="24dp"
-        android:layout_marginTop="8dp"
-        android:layout_marginEnd="24dp"
+        android:layout_marginStart="50dp"
+        android:layout_marginEnd="50dp"
         android:minHeight="48dp"
+        app:layout_constraintBottom_toTopOf="@+id/btnGuardarTorneo"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@id/tvCategoria" />
+        app:layout_constraintTop_toBottomOf="@+id/etFechaFin" />
 
 
     <Button
         android:id="@+id/btnGuardarTorneo"
         android:layout_width="0dp"
         android:layout_height="wrap_content"
-        android:layout_marginStart="24dp"
-        android:layout_marginTop="24dp"
-        android:layout_marginEnd="24dp"
-        android:text="@string/btn_guardar_torneo"
+        android:layout_marginStart="50dp"
+        android:layout_marginTop="50dp"
+        android:layout_marginEnd="50dp"
+        android:text="guardar torneo"
         app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@id/spCategoria" />
+        app:layout_constraintTop_toBottomOf="@id/etFechaFin" />
+
+
 
 
 </androidx.constraintlayout.widget.ConstraintLayout>
