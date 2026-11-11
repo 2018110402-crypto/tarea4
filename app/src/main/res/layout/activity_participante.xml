@@ -6,12 +6,14 @@
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    tools:context=".controller.ParticipanteActivity">
+    tools:context=".ParticipanteActivity">
 
     <TextView
         android:id="@+id/tvTituloParticipante"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
+        android:layout_marginStart="50dp"
+        android:layout_marginEnd="50dp"
         android:layout_marginTop="24dp"
         android:text="@string/titulo_participante"
         android:textSize="24sp"
@@ -23,6 +25,8 @@
     <EditText
         android:id="@+id/etNombre"
         android:layout_width="0dp"
+        android:layout_marginStart="50dp"
+        android:layout_marginEnd="50dp"
         android:layout_height="wrap_content"
         android:layout_marginTop="32dp"
         android:hint="@string/hint_nombre"
@@ -33,87 +37,58 @@
         app:layout_constraintTop_toBottomOf="@id/tvTituloParticipante" />
 
     <EditText
-        android:id="@+id/etEdad"
+        android:id="@+id/etApellidos"
         android:layout_width="0dp"
+        android:layout_marginStart="50dp"
+        android:layout_marginEnd="50dp"
         android:layout_height="wrap_content"
         android:layout_marginTop="16dp"
-        android:hint="@string/hint_edad"
-        android:inputType="number"
+        android:hint="@string/hint_apellidos"
+        android:inputType="textPersonName"
         android:minHeight="48dp"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@id/etNombre" />
 
-    <TextView
-        android:id="@+id/tvDeporte"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="24dp"
-        android:text="@string/lbl_deporte"
-        android:textSize="16sp"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@id/etEdad" />
-
-    <Spinner
-        android:id="@+id/spDeporte"
+    <EditText
+        android:id="@+id/etCorreo"
         android:layout_width="0dp"
-        android:layout_height="48dp"
-        android:layout_marginTop="8dp"
+        android:layout_marginStart="50dp"
+        android:layout_marginEnd="50dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:hint="@string/hint_correo"
+        android:inputType="textEmailAddress"
+        android:minHeight="48dp"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@id/tvDeporte" />
+        app:layout_constraintTop_toBottomOf="@id/etApellidos" />
 
-    <TextView
-        android:id="@+id/tvSexo"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="24dp"
-        android:text="@string/lbl_sexo"
-        android:textSize="16sp"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@id/spDeporte" />
-
-    <RadioGroup
-        android:id="@+id/rgSexo"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="8dp"
-        android:orientation="horizontal"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@id/tvSexo">
-
-       <RadioButton
-          android:id="@+id/rbMasculino"
-          android:layout_width="wrap_content"
-          android:layout_height="wrap_content"
-          android:text="@string/masculino" />
-
-       <RadioButton
-          android:id="@+id/rbFemenino"
-          android:layout_width="wrap_content"
-          android:layout_height="wrap_content"
-          android:layout_marginStart="16dp"
-          android:text="@string/femenino" />
-    </RadioGroup>
-
-    <CheckBox
-        android:id="@+id/chkInscripcion"
+    <EditText
+        android:id="@+id/etTelefono"
         android:layout_width="0dp"
+        android:layout_marginStart="50dp"
+        android:layout_marginEnd="50dp"
         android:layout_height="wrap_content"
-        android:layout_marginTop="24dp"
-        android:text="@string/chk_inscripcion"
+        android:layout_marginTop="16dp"
+        android:hint="@string/hint_telefono"
+        android:inputType="phone"
+        android:minHeight="48dp"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@id/rgSexo" />
+        app:layout_constraintTop_toBottomOf="@id/etCorreo" />
+
 
     <Button
         android:id="@+id/btnGuardar"
         android:layout_width="0dp"
+        android:layout_marginStart="50dp"
+        android:layout_marginEnd="50dp"
         android:layout_height="wrap_content"
         android:layout_marginTop="24dp"
         android:text="@string/btn_guardar"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@id/chkInscripcion" />
+        app:layout_constraintTop_toBottomOf="@id/etTelefono" />
 
 </androidx.constraintlayout.widget.ConstraintLayout>
