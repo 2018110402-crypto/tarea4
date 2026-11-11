@@ -1,4 +1,4 @@
-package com.udh.appdeportes.controller;
+package com.udh.appdeportes;
 
 import android.os.Bundle;
 
@@ -7,8 +7,6 @@ import androidx.appcompat.app.AppCompatActivity;
 import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
-
-import com.udh.appdeportes.R;
 
 public class ListaTorneosActivity extends AppCompatActivity {
 

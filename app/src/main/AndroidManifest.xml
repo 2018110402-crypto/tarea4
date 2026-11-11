@@ -22,15 +22,15 @@
             </intent-filter>
         </activity>
         <activity
-            android:name=".controller.ParticipanteActivity"
+            android:name=".ParticipanteActivity"
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
         <activity
-            android:name=".controller.TorneoActivity"
+            android:name=".TorneoActivity"
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
         <activity
-            android:name=".controller.ListaTorneosActivity"
+            android:name=".ListaTorneosActivity"
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
     </application>

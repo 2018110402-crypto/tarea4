@@ -6,12 +6,9 @@
     <string name="btn_lista">Ver torneos</string>
     <string name="titulo_participante">Registro de participante</string>
     <string name="hint_nombre">Ingrese el nombre completo</string>
-    <string name="hint_edad">Ingrese la edad</string>
-    <string name="lbl_deporte">Seleccione el deporte</string>
-    <string name="lbl_sexo">Sexo</string>
-    <string name="masculino">Masculino</string>
-    <string name="femenino">Femenino</string>
-    <string name="chk_inscripcion">Confirmar los datos de inscripción</string>
+    <string name="hint_apellidos">Ingrese los apellidos</string>
+    <string name="hint_correo">Ingrese el correo electrónico</string>
+    <string name="hint_telefono">Ingrese el número de teléfono</string>
     <string name="btn_guardar">Guardar </string>
     <string name="error_campos">Complete los campos obligatorios</string>
     <string name="guardado_correcto">Participante registrado correctamente</string>

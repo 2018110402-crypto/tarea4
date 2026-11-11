@@ -10,10 +10,6 @@ import androidx.core.view.WindowInsetsCompat;
 import android.content.Intent;
 import android.widget.Button;
 
-import com.udh.appdeportes.controller.ListaTorneosActivity;
-import com.udh.appdeportes.controller.ParticipanteActivity;
-import com.udh.appdeportes.controller.TorneoActivity;
-
 public class MainActivity extends AppCompatActivity {
 
     @Override
