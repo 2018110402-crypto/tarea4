@@ -6,7 +6,7 @@ import android.widget.Button;
 import android.widget.EditText;
 import android.widget.Spinner;
 import android.widget.Toast;
-
+import android.content.Intent;
 import androidx.activity.EdgeToEdge;
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.core.graphics.Insets;
@@ -47,7 +47,12 @@ public class TorneoActivity extends AppCompatActivity {
             if (nombreTorneo.isEmpty() || fechaInicio.isEmpty() || fechaFin.isEmpty() || estado.isEmpty()) {
                 Toast.makeText(this, "Complete todos los campos", Toast.LENGTH_SHORT).show();
             } else {
-                Toast.makeText(this, "Torneo registrado correctamente", Toast.LENGTH_SHORT).show();
+                Intent intent = new Intent(TorneoActivity.this, ListaTorneosActivity.class);
+                intent.putExtra("nombre", nombreTorneo);
+                intent.putExtra("fechaInicio", fechaInicio);
+                intent.putExtra("fechaFin", fechaFin);
+                intent.putExtra("estado", estado);
+                startActivity(intent);;
             }
 
         });
