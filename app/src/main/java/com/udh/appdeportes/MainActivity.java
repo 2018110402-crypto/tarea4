@@ -20,7 +20,6 @@ public class MainActivity extends AppCompatActivity {
 
         Button btnParticipantes = findViewById(R.id.btnParticipantes);
         Button btnTorneos = findViewById(R.id.btnTorneos);
-        Button btnLista = findViewById(R.id.btnLista);
         Button btnEquipos = findViewById(R.id.btnEquipos);
         Button btnInscripciones = findViewById(R.id.btnInscripciones);
         Button btnPartidosyResultados = findViewById(R.id.btnPartidosyResultados);
@@ -33,14 +32,10 @@ public class MainActivity extends AppCompatActivity {
         });
 
         btnTorneos.setOnClickListener(v -> {
-            Intent intent = new Intent(MainActivity.this, TorneoActivity.class);
+            Intent intent = new Intent(MainActivity.this, MenuTorneosActivity.class);
             startActivity(intent);
         });
 
-        btnLista.setOnClickListener(v -> {
-            Intent intent = new Intent(MainActivity.this, ListaTorneosActivity.class);
-            startActivity(intent);
-        });
 
         ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main), (v, insets) -> {
             Insets systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars());
