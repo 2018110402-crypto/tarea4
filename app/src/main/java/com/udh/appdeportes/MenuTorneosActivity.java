@@ -19,6 +19,7 @@ public class MenuTorneosActivity extends AppCompatActivity {
 
         Button btnRegistrarTorneo = findViewById(R.id.btnRegistrarTorneo);
         Button btnVerTorneos = findViewById(R.id.btnVerTorneos);
+        Button btnRegresarMenu = findViewById(R.id.btnRegresarMenu);
 
         btnRegistrarTorneo.setOnClickListener(v -> {
             Intent intent = new Intent(MenuTorneosActivity.this, TorneoActivity.class);
@@ -28,6 +29,10 @@ public class MenuTorneosActivity extends AppCompatActivity {
         btnVerTorneos.setOnClickListener(v -> {
             Intent intent = new Intent(MenuTorneosActivity.this, ListaTorneosActivity.class);
             startActivity(intent);
+        });
+
+        btnRegresarMenu.setOnClickListener(v -> {
+            finish();
         });
 
         ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main), (v, insets) -> {

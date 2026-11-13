@@ -1,6 +1,8 @@
 package com.udh.appdeportes;
 
 import android.os.Bundle;
+import android.widget.Button;
+
 import androidx.activity.EdgeToEdge;
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.core.graphics.Insets;
@@ -18,6 +20,7 @@ public class ListaTorneosActivity extends AppCompatActivity {
         super.onCreate(savedInstanceState);
         EdgeToEdge.enable(this);
         setContentView(R.layout.activity_lista_torneos);
+        Button btnRegresar = findViewById(R.id.btnRegresar);
 
         RecyclerView rvTorneos = findViewById(R.id.rvTorneos);
 
@@ -26,6 +29,9 @@ public class ListaTorneosActivity extends AppCompatActivity {
         TorneoAdapter adapter = new TorneoAdapter(Torneo.listaTorneos);
 
         rvTorneos.setAdapter(adapter);
+        btnRegresar.setOnClickListener(v -> {
+            finish();
+        });
 
         ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main), (v, insets) -> {
             Insets systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars());

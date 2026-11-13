@@ -25,6 +25,7 @@ public class TorneoActivity extends AppCompatActivity {
         EditText etFechaFin = findViewById(R.id.etFechaFin);
         Spinner spEstado = findViewById(R.id.spEstado);
         Button btnGuardarTorneo = findViewById(R.id.btnGuardarTorneo);
+        Button btnRegresar = findViewById(R.id.btnRegresar);
 
         String[] estados = {"Pendiente", "En curso", "Finalizado"};
         ArrayAdapter<String> adapter = new ArrayAdapter<>(
@@ -53,6 +54,10 @@ public class TorneoActivity extends AppCompatActivity {
                 finish();
             }
 
+        });
+
+        btnRegresar.setOnClickListener(v -> {
+            finish();
         });
         ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main), (v, insets) -> {
             Insets systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars());

@@ -28,6 +28,7 @@ public class ParticipanteActivity extends AppCompatActivity {
         EditText etCorreo = findViewById(R.id.etCorreo);
         EditText etTelefono = findViewById(R.id.etTelefono);
         Button btnGuardar = findViewById(R.id.btnGuardar);
+        Button btnRegresar = findViewById(R.id.btnRegresar);
 
         btnGuardar.setOnClickListener(v -> {
             String nombre = etNombre.getText().toString();
@@ -41,6 +42,9 @@ public class ParticipanteActivity extends AppCompatActivity {
                 Toast.makeText(this, "Participante registrado correctamente", Toast.LENGTH_SHORT).show();
             }
 
+        });
+        btnRegresar.setOnClickListener(v -> {
+            finish();
         });
 
 
