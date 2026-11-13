@@ -36,6 +36,11 @@ public class MainActivity extends AppCompatActivity {
             startActivity(intent);
         });
 
+        btnEquipos.setOnClickListener(v -> {
+            Intent intent = new Intent(MainActivity.this, EquipoActivity.class);
+            startActivity(intent);
+        });
+
 
         ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main), (v, insets) -> {
             Insets systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars());
