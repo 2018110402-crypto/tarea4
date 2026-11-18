@@ -5,42 +5,42 @@
     xmlns:app="http://schemas.android.com/apk/res-auto">
 
 
+
     <TextView
-        android:id="@+id/tvIdEquipo"
-        android:layout_width="200dp"
-        android:layout_height="30dp"
-        android:text="ID Equipo"
+        android:id="@+id/tvNombreEquipo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="30dp"
+        android:text="Equipo"
         android:textSize="18sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.498"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent" />
 
     <TextView
-        android:id="@+id/tvNombreEquipo"
-        android:layout_width="250dp"
-        android:layout_height="35dp"
-        android:text="Nombre del equipo"
-        android:textSize="22sp"
-        android:textStyle="bold"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@id/tvIdEquipo" />
-
-    <TextView
         android:id="@+id/tvCategoriaEquipo"
-        android:layout_width="250dp"
-        android:layout_height="30dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
         android:text="Categoría"
         android:textSize="18sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.498"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@id/tvNombreEquipo" />
+        app:layout_constraintTop_toBottomOf="@+id/tvNombreEquipo" />
 
     <TextView
         android:id="@+id/tvEntrenadorEquipo"
-        android:layout_width="250dp"
-        android:layout_height="30dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
         android:text="Entrenador"
         android:textSize="18sp"
+        app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@id/tvCategoriaEquipo"
-        app:layout_constraintBottom_toBottomOf="parent" />
+        app:layout_constraintTop_toBottomOf="@+id/tvCategoriaEquipo" />
+
 
 </androidx.constraintlayout.widget.ConstraintLayout>

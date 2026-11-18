@@ -1,6 +1,8 @@
+
 package com.udh.appdeportes;
 
 import android.os.Bundle;
+import android.content.Intent;
 import android.widget.Button;
 import android.widget.EditText;
 import android.widget.Toast;
@@ -24,6 +26,7 @@ public class EquipoActivity extends AppCompatActivity {
         EditText etEntrenador = findViewById(R.id.etEntrenador);
 
         Button btnGuardarEquipo = findViewById(R.id.btnGuardarEquipo);
+        Button btnVerEquipos = findViewById(R.id.btnVerEquipos);
         Button btnRegresar = findViewById(R.id.btnRegresar);
 
         btnGuardarEquipo.setOnClickListener(v -> {
@@ -45,8 +48,15 @@ public class EquipoActivity extends AppCompatActivity {
 
                 Toast.makeText(this, "Equipo guardado correctamente", Toast.LENGTH_SHORT).show();
 
-                finish();
+                etNombreEquipo.setText("");
+                etCategoria.setText("");
+                etEntrenador.setText("");
             }
+        });
+
+        btnVerEquipos.setOnClickListener(v -> {
+            Intent intent = new Intent(EquipoActivity.this, ListaEquiposActivity.class);
+            startActivity(intent);
         });
 
         btnRegresar.setOnClickListener(v -> {
