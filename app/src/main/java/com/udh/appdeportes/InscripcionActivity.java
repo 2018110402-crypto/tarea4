@@ -100,7 +100,7 @@ public class InscripcionActivity extends AppCompatActivity {
                     || spEquipo.getSelectedItemPosition() == 0
                     || spTorneo.getSelectedItemPosition() == 0
                     || spEstadoInscripcion.getSelectedItemPosition() == 0) {
-s
+
                 Toast.makeText(this, "Complete todos los campos", Toast.LENGTH_SHORT).show();
 
             } else {
