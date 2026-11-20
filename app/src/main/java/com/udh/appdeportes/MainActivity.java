@@ -47,6 +47,11 @@ public class MainActivity extends AppCompatActivity {
             startActivity(intent);
         });
 
+        btnPartidosyResultados.setOnClickListener(v -> {
+            Intent intent = new Intent(MainActivity.this, MenuPartidosResultadosActivity.class);
+            startActivity(intent);
+        });
+
         ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main), (v, insets) -> {
             Insets systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars());
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
