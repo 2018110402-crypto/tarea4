@@ -1,14 +1,15 @@
+
 package com.udh.appdeportes;
 
 import android.os.Bundle;
+import android.content.Intent;
+import android.widget.Button;
 
 import androidx.activity.EdgeToEdge;
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
-import android.content.Intent;
-import android.widget.Button;
 
 public class MainActivity extends AppCompatActivity {
 
@@ -41,6 +42,10 @@ public class MainActivity extends AppCompatActivity {
             startActivity(intent);
         });
 
+        btnInscripciones.setOnClickListener(v -> {
+            Intent intent = new Intent(MainActivity.this, InscripcionActivity.class);
+            startActivity(intent);
+        });
 
         ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main), (v, insets) -> {
             Insets systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars());

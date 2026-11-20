@@ -2,12 +2,12 @@
 package com.udh.appdeportes;
 
 import android.os.Bundle;
+import android.content.Intent;
 import android.widget.ArrayAdapter;
 import android.widget.Button;
 import android.widget.EditText;
 import android.widget.Spinner;
 import android.widget.Toast;
-import android.content.Intent;
 
 import androidx.activity.EdgeToEdge;
 import androidx.appcompat.app.AppCompatActivity;
@@ -73,7 +73,12 @@ public class InscripcionActivity extends AppCompatActivity {
 
         spTorneo.setAdapter(adapterTorneos);
 
-        String[] estados = {"Seleccione estado", "Pendiente", "Confirmada", "Cancelada"};
+        String[] estados = {
+                "Seleccione estado",
+                "Pendiente",
+                "Confirmado",
+                "Cancelada"
+        };
 
         ArrayAdapter<String> adapterEstados = new ArrayAdapter<>(
                 this,
@@ -132,6 +137,11 @@ public class InscripcionActivity extends AppCompatActivity {
                 spTorneo.setSelection(0);
                 spEstadoInscripcion.setSelection(0);
             }
+        });
+
+        btnVerInscripciones.setOnClickListener(v -> {
+            Intent intent = new Intent(InscripcionActivity.this, ListaInscripcionesActivity.class);
+            startActivity(intent);
         });
 
         btnRegresar.setOnClickListener(v -> {
