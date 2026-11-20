@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MenuPartidosResultadosActivity">
+
+    <TextView
+        android:id="@+id/tvTituloPartidos"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="80dp"
+        android:text=" PARTIDOS Y RESULTADOS"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <Button
+        android:id="@+id/btnProgramarPartido"
+        android:layout_width="195dp"
+        android:layout_height="54dp"
+        android:layout_marginTop="60dp"
+        android:text="PROGRAMAR PARTIDO"
+        app:layout_constraintTop_toBottomOf="@id/tvTituloPartidos"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <Button
+        android:id="@+id/btnVerPartidos"
+        android:layout_width="195dp"
+        android:layout_height="54dp"
+        android:layout_marginTop="16dp"
+        android:text="VER PARTIDOS"
+        app:layout_constraintTop_toBottomOf="@id/btnProgramarPartido"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <Button
+        android:id="@+id/btnRegistrarResultado"
+        android:layout_width="195dp"
+        android:layout_height="54dp"
+        android:layout_marginTop="16dp"
+        android:text="REGISTRAR RESULTADO"
+        app:layout_constraintTop_toBottomOf="@id/btnVerPartidos"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <Button
+        android:id="@+id/btnVerResultados"
+        android:layout_width="195dp"
+        android:layout_height="54dp"
+        android:layout_marginTop="16dp"
+        android:text="VER RESULTADOS"
+        app:layout_constraintTop_toBottomOf="@id/btnRegistrarResultado"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <Button
+        android:id="@+id/btnRegresarMenu"
+        android:layout_width="wrap_content"
+        android:layout_height="48dp"
+        android:minHeight="48dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginBottom="16dp"
+        android:text="REGRESAR"
+        android:textSize="11sp"
+        android:paddingStart="8dp"
+        android:paddingEnd="8dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent" />
+
+
+
+
+
+
+
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
