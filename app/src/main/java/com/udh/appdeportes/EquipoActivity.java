@@ -1,4 +1,3 @@
-
 package com.udh.appdeportes;
 
 import android.os.Bundle;
@@ -27,6 +26,7 @@ public class EquipoActivity extends AppCompatActivity {
 
         Button btnGuardarEquipo = findViewById(R.id.btnGuardarEquipo);
         Button btnVerEquipos = findViewById(R.id.btnVerEquipos);
+        Button btnAsignarParticipantes = findViewById(R.id.btnAsignarParticipantes);
         Button btnRegresar = findViewById(R.id.btnRegresar);
 
         btnGuardarEquipo.setOnClickListener(v -> {
@@ -56,6 +56,11 @@ public class EquipoActivity extends AppCompatActivity {
 
         btnVerEquipos.setOnClickListener(v -> {
             Intent intent = new Intent(EquipoActivity.this, ListaEquiposActivity.class);
+            startActivity(intent);
+        });
+
+        btnAsignarParticipantes.setOnClickListener(v -> {
+            Intent intent = new Intent(EquipoActivity.this, AsignarParticipanteActivity.class);
             startActivity(intent);
         });
 
