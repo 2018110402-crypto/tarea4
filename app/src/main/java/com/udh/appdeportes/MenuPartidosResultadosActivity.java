@@ -1,8 +1,7 @@
-
 package com.udh.appdeportes;
 
-import android.os.Bundle;
 import android.content.Intent;
+import android.os.Bundle;
 import android.widget.Button;
 
 import androidx.activity.EdgeToEdge;
@@ -20,12 +19,27 @@ public class MenuPartidosResultadosActivity extends AppCompatActivity {
         setContentView(R.layout.activity_menu_partidos_resultados);
 
         Button btnProgramarPartido = findViewById(R.id.btnProgramarPartido);
+        Button btnVerPartidos = findViewById(R.id.btnVerPartidos);
         Button btnRegresarMenu = findViewById(R.id.btnRegresarMenu);
 
+
         btnProgramarPartido.setOnClickListener(v -> {
-            Intent intent = new Intent(MenuPartidosResultadosActivity.this, PartidoActivity.class);
+            Intent intent = new Intent(
+                    MenuPartidosResultadosActivity.this,
+                    PartidoActivity.class
+            );
             startActivity(intent);
         });
+
+
+        btnVerPartidos.setOnClickListener(v -> {
+            Intent intent = new Intent(
+                    MenuPartidosResultadosActivity.this,
+                    ListaPartidosActivity.class
+            );
+            startActivity(intent);
+        });
+
 
         btnRegresarMenu.setOnClickListener(v -> {
             finish();
@@ -33,7 +47,12 @@ public class MenuPartidosResultadosActivity extends AppCompatActivity {
 
         ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main), (v, insets) -> {
             Insets systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars());
-            v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
+            v.setPadding(
+                    systemBars.left,
+                    systemBars.top,
+                    systemBars.right,
+                    systemBars.bottom
+            );
             return insets;
         });
     }
