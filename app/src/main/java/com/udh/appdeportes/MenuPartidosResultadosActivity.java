@@ -20,8 +20,9 @@ public class MenuPartidosResultadosActivity extends AppCompatActivity {
 
         Button btnProgramarPartido = findViewById(R.id.btnProgramarPartido);
         Button btnVerPartidos = findViewById(R.id.btnVerPartidos);
+        Button btnRegistrarResultado = findViewById(R.id.btnRegistrarResultado);
+        Button btnVerResultados = findViewById(R.id.btnVerResultados);
         Button btnRegresarMenu = findViewById(R.id.btnRegresarMenu);
-
 
         btnProgramarPartido.setOnClickListener(v -> {
             Intent intent = new Intent(
@@ -31,7 +32,6 @@ public class MenuPartidosResultadosActivity extends AppCompatActivity {
             startActivity(intent);
         });
 
-
         btnVerPartidos.setOnClickListener(v -> {
             Intent intent = new Intent(
                     MenuPartidosResultadosActivity.this,
@@ -40,6 +40,21 @@ public class MenuPartidosResultadosActivity extends AppCompatActivity {
             startActivity(intent);
         });
 
+        btnRegistrarResultado.setOnClickListener(v -> {
+            Intent intent = new Intent(
+                    MenuPartidosResultadosActivity.this,
+                    ResultadoActivity.class
+            );
+            startActivity(intent);
+        });
+
+        btnVerResultados.setOnClickListener(v -> {
+            Intent intent = new Intent(
+                    MenuPartidosResultadosActivity.this,
+                    ListaResultadosActivity.class
+            );
+            startActivity(intent);
+        });
 
         btnRegresarMenu.setOnClickListener(v -> {
             finish();
@@ -47,12 +62,7 @@ public class MenuPartidosResultadosActivity extends AppCompatActivity {
 
         ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main), (v, insets) -> {
             Insets systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars());
-            v.setPadding(
-                    systemBars.left,
-                    systemBars.top,
-                    systemBars.right,
-                    systemBars.bottom
-            );
+            v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
             return insets;
         });
     }

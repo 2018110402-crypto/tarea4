@@ -78,7 +78,11 @@
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
         <activity
-            android:name=".activity_lista_resultados"
+            android:name=".ListaResultadosActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".NotificacionActivity"
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
     </application>
