@@ -24,7 +24,6 @@ public class MainActivity extends AppCompatActivity {
         Button btnEquipos = findViewById(R.id.btnEquipos);
         Button btnInscripciones = findViewById(R.id.btnInscripciones);
         Button btnPartidosyResultados = findViewById(R.id.btnPartidosyResultados);
-        Button btnEstadisticas = findViewById(R.id.btnEstadisticas);
         Button btnNotificaciones = findViewById(R.id.btnNotificaciones);
 
         btnParticipantes.setOnClickListener(v -> {
@@ -49,6 +48,11 @@ public class MainActivity extends AppCompatActivity {
 
         btnPartidosyResultados.setOnClickListener(v -> {
             Intent intent = new Intent(MainActivity.this, MenuPartidosResultadosActivity.class);
+            startActivity(intent);
+        });
+
+        btnNotificaciones.setOnClickListener(v -> {
+            Intent intent = new Intent(MainActivity.this, NotificacionActivity.class);
             startActivity(intent);
         });
 
