@@ -1,5 +1,6 @@
 package com.udh.appdeportes;
 
+import android.content.Intent;
 import android.os.Bundle;
 import android.widget.Button;
 import android.widget.EditText;
@@ -24,6 +25,7 @@ public class ParticipanteActivity extends AppCompatActivity {
         EditText etCorreo = findViewById(R.id.etCorreo);
         EditText etTelefono = findViewById(R.id.etTelefono);
         Button btnGuardar = findViewById(R.id.btnGuardar);
+        Button btnVerParticipantes = findViewById(R.id.btnVerParticipantes);
         Button btnRegresar = findViewById(R.id.btnRegresar);
 
         btnGuardar.setOnClickListener(v -> {
@@ -58,6 +60,11 @@ public class ParticipanteActivity extends AppCompatActivity {
                 etCorreo.setText("");
                 etTelefono.setText("");
             }
+        });
+
+        btnVerParticipantes.setOnClickListener(v -> {
+            Intent intent = new Intent(ParticipanteActivity.this, ListaParticipantesActivity.class);
+            startActivity(intent);
         });
 
         btnRegresar.setOnClickListener(v -> {

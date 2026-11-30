@@ -25,9 +25,9 @@
     <EditText
         android:id="@+id/etNombre"
         android:layout_width="0dp"
+        android:layout_height="wrap_content"
         android:layout_marginStart="50dp"
         android:layout_marginEnd="50dp"
-        android:layout_height="wrap_content"
         android:layout_marginTop="32dp"
         android:hint="Ingrese Nombre Completos"
         android:inputType="textPersonName"
@@ -39,9 +39,9 @@
     <EditText
         android:id="@+id/etApellidos"
         android:layout_width="0dp"
+        android:layout_height="wrap_content"
         android:layout_marginStart="50dp"
         android:layout_marginEnd="50dp"
-        android:layout_height="wrap_content"
         android:layout_marginTop="16dp"
         android:hint="Ingrese Apellidos Completos"
         android:inputType="textPersonName"
@@ -53,9 +53,9 @@
     <EditText
         android:id="@+id/etCorreo"
         android:layout_width="0dp"
+        android:layout_height="wrap_content"
         android:layout_marginStart="50dp"
         android:layout_marginEnd="50dp"
-        android:layout_height="wrap_content"
         android:layout_marginTop="16dp"
         android:hint="Ingrese Correo"
         android:inputType="textEmailAddress"
@@ -67,9 +67,9 @@
     <EditText
         android:id="@+id/etTelefono"
         android:layout_width="0dp"
+        android:layout_height="wrap_content"
         android:layout_marginStart="50dp"
         android:layout_marginEnd="50dp"
-        android:layout_height="wrap_content"
         android:layout_marginTop="16dp"
         android:hint="Ingrese Telefono"
         android:inputType="phone"
@@ -78,18 +78,29 @@
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@id/etCorreo" />
 
-
     <Button
         android:id="@+id/btnGuardar"
         android:layout_width="0dp"
+        android:layout_height="wrap_content"
         android:layout_marginStart="50dp"
         android:layout_marginEnd="50dp"
-        android:layout_height="wrap_content"
         android:layout_marginTop="24dp"
         android:text="Guardar Participante"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@id/etTelefono" />
+
+    <Button
+        android:id="@+id/btnVerParticipantes"
+        android:layout_width="216dp"
+        android:layout_height="40dp"
+        android:layout_marginStart="50dp"
+        android:layout_marginTop="12dp"
+        android:layout_marginEnd="50dp"
+        android:text="VER PARTICIPANTES"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/btnGuardar" />
 
     <Button
         android:id="@+id/btnRegresar"
