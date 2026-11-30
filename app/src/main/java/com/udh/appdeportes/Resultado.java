@@ -7,17 +7,14 @@ public class Resultado {
     private int idResultado;
     private int puntuacionLocal;
     private int puntuacionVisitante;
-    private String observacion;
     private Partido partido;
 
     public static ArrayList<Resultado> listaResultados = new ArrayList<>();
 
-    public Resultado(int idResultado, int puntuacionLocal, int puntuacionVisitante,
-                     String observacion, Partido partido) {
+    public Resultado(int idResultado, int puntuacionLocal, int puntuacionVisitante, Partido partido) {
         this.idResultado = idResultado;
         this.puntuacionLocal = puntuacionLocal;
         this.puntuacionVisitante = puntuacionVisitante;
-        this.observacion = observacion;
         this.partido = partido;
     }
 
@@ -31,10 +28,6 @@ public class Resultado {
 
     public int getPuntuacionVisitante() {
         return puntuacionVisitante;
-    }
-
-    public String getObservacion() {
-        return observacion;
     }
 
     public Partido getPartido() {
